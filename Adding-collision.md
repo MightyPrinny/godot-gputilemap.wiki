@@ -1,4 +1,4 @@
-Placing collision objects on the map can be tedious, so I've implemented a way of doing it automatically.
+Placing collision objects on the map can be tedious, but this addon has a way of doing it automatically.
 
 For this custom scripts are used, you need to make a script to handle instancing, I'm going to use this script in this example:
 
