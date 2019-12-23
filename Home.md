@@ -1,1 +1,1 @@
-Welcome to the godot-gputilemap wiki!
+Here you'll find details about the features of this addon.
