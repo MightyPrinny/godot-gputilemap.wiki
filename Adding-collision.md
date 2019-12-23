@@ -35,7 +35,7 @@ func can_expand_v(type):
 
 ```
 
-The script needs to have 3 functions, make_instance, can_expand_h and can_expand_v. A type id is passed to the make_instance call so the script knows what kind of tile it's dealing with, this script only handles the type 0, what these types mean depends on the script and the types of each tile can be set on the tileset view using the right click menu, the type id is given to all the selected tiles, set it to -1 remove the type id. This data is stored in the tilemap node in it's tile_data property.
+The script needs to have 3 functions, make_instance, can_expand_h and can_expand_v. A type id is passed to the make_instance call so the script knows what kind of tile it's dealing with, this script only handles the type 0, what these types mean depends on the script and the types of each tile can be set on the tileset view using the right click menu, the type id is given to all the selected tiles, set it to -1 remove the type id. This data is stored in the tilemap node in its tile_data property.
 
 ![](https://i.imgur.com/muWMSAK.png)
 
