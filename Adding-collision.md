@@ -39,7 +39,7 @@ The script needs to have 3 functions, make_instance, can_expand_h and can_expand
 
 ![](https://i.imgur.com/muWMSAK.png)
 
-As you can see in the code make_instance returns a new node recognizes the type id.
+As you can see in the code make_instance returns a new node if it recognizes the type id.
 The other methods are to customize how the collision generation is optimized, both indicate weather the instanced node can be scaled to cover multiple tiles, this makes the instance generation faster, for solid blocks both should return true, but if say you have a ladder that's an area 2d maybe you just want it to be extended vertically so can_expand_h should return false in that case and for slopes both should return false.
 
 Once you've set up your script and the tile ids you can generate the collision by clicking on options->generate instances.
