@@ -23,3 +23,7 @@ Full
 ![](https://i.imgur.com/QDiWA6X.png)
 
 If your tileset is arranged like this just select tiles on the tileset view, right click and click on "setup autotile", you'll have to enter a group id for the selected tiles, tiles with different group id will ignore each other, this is so you can have multiple autotile setups in a single tileset texture.
+
+For the manual setup you'll have to use this guide to assing your autotile ids manually:
+
+![](https://i.imgur.com/Fvwcel1.png)
